@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import yt_dlp\")",
+      "Bash(pip3 show *)"
+    ]
+  }
+}

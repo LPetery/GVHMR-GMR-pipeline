@@ -1,0 +1,10 @@
+
+# large model files
+smpl/SMPL_NEUTRAL.pkl
+smplx/SMPLX_FEMALE.npz
+smplx/SMPLX_MALE.npz
+smplx/SMPLX_NEUTRAL.npz
+smplx/SMPLX_FEMALE.pkl
+smplx/SMPLX_MALE.pkl
+smplx/SMPLX_NEUTRAL.pkl
+smplx/smplx_npz.zip
