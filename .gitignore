@@ -8,3 +8,8 @@ smplx/SMPLX_FEMALE.pkl
 smplx/SMPLX_MALE.pkl
 smplx/SMPLX_NEUTRAL.pkl
 smplx/smplx_npz.zip
+smpl/
+smplx/
+*.pkl
+*.npz
+*.zip
